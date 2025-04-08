@@ -16,12 +16,12 @@
 * [MunkiScripts][munkiscripts]
 
 
-[home]: https://github.com/SteveKueng/munkiwebadmin/wiki
-[gettingstarted]: https://github.com/SteveKueng/munkiwebadmin/wiki/Getting-started
-[docker]: https://github.com/SteveKueng/munkiwebadmin/wiki/Docker
-[azurewebapp]: https://github.com/SteveKueng/munkiwebadmin/wiki/AzureWebApp
-[settings]: https://github.com/SteveKueng/munkiwebadmin/wiki/Settings
-[api]: https://github.com/SteveKueng/munkiwebadmin/wiki/API
-[munkiscripts]: https://github.com/SteveKueng/munkiwebadmin/wiki/MunkiScripts
-[permissions]: https://github.com/SteveKueng/munkiwebadmin/wiki/Permissions
-[azureauth]: https://github.com/SteveKueng/munkiwebadmin/wiki/AzureAuth
+[home]: https://github.com/SteveKueng/mwa3/wiki
+[gettingstarted]: https://github.com/SteveKueng/mwa3/wiki/Getting-started
+[docker]: https://github.com/SteveKueng/mwa3/wiki/Docker
+[azurewebapp]: https://github.com/SteveKueng/mwa3/wiki/AzureWebApp
+[settings]: https://github.com/SteveKueng/mwa3/wiki/Settings
+[api]: https://github.com/SteveKueng/mwa3/wiki/API
+[munkiscripts]: https://github.com/SteveKueng/mwa3/wiki/MunkiScripts
+[permissions]: https://github.com/SteveKueng/mwa3/wiki/Permissions
+[azureauth]: https://github.com/SteveKueng/mwa3/wiki/AzureAuth
